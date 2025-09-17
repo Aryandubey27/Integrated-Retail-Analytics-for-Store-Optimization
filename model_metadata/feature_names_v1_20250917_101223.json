@@ -1,0 +1,23 @@
+{
+    "features": [
+        "Store",
+        "Dept",
+        "IsHoliday",
+        "Size",
+        "Temperature",
+        "Fuel_Price",
+        "MarkDown1",
+        "MarkDown2",
+        "MarkDown3",
+        "MarkDown4",
+        "MarkDown5",
+        "CPI",
+        "Unemployment",
+        "Year",
+        "Month",
+        "WeekOfYear",
+        "Day",
+        "Type_B",
+        "Type_C"
+    ]
+}
